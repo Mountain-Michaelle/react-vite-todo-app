@@ -1,0 +1,45 @@
+
+h2{
+    margin: 0 !important;
+    padding: 0;
+}
+
+.todo-app{
+    margin: 0;
+    width: 100%;
+    background: #f5f7f7ee;
+}
+
+.todo-container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: min(1920px, 92%);
+    margin: 0 auto;
+    border: 1px solid skyblue;
+    margin: 20px;
+    margin-bottom: 10px;
+}
+
+.todo-input{
+    display: flex;
+    gap: 1rem;
+    padding: 10px;
+}
+
+.todo-input input{
+    padding: 10px;
+    width: 70%;
+    outline: 1px solid #bababa;
+    border: 1px solid #d8d8d8;
+    font-size: 20px;
+    border-radius: 1rem;
+}
+
+.todo-input button{
+    padding: 10px 15px 10px 15px;
+    font-size: 20px;
+    border-radius: 1rem;
+    
+}
